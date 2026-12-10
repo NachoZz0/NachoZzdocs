@@ -1,6 +1,6 @@
 # 开始
 
-> 欢迎来到NachoZz的Minecraft服务器wiki.
+> 欢迎来到NachoZz的Minecraft服务器docs.
 
 ![](https://pic1.imgdb.cn/item/6a41e28a33bc7bc02d7ce816.png)
 
